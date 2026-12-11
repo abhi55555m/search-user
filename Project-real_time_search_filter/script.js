@@ -75,3 +75,12 @@ function showUsers(arr) {
     document.querySelector(".cards").appendChild(card);
   });
 }
+showUsers(users);
+let inp = document.querySelector('.inp')
+inp.addEventListener("input",function() {
+  let filteredusers = users.filter(function(){
+    return user.name.startsWith(inp.value)
+  });
+  document.querySelector(".cards").innerHTML = "";
+  showUsers(newUsers);
+})
